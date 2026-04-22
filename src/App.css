@@ -1,0 +1,137 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  background: #0a0e14;
+  color: #f4f1ea;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 64px 32px 96px;
+}
+
+.hero {
+  text-align: center;
+  padding: 48px 0 40px;
+}
+
+.tag {
+  font-size: 13px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #c68c40;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 4.5vw, 56px);
+  line-height: 1.1;
+  margin: 0 0 20px;
+  font-weight: 800;
+  color: #f4f1ea;
+}
+
+.hero .tr {
+  color: #9aa7b4;
+  font-weight: 600;
+}
+
+.hero .sub {
+  font-size: 18px;
+  color: #c5cdd6;
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.player-wrap {
+  margin: 40px 0 72px;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+}
+
+.chapters h2 {
+  font-size: 24px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #c68c40;
+  margin: 0 0 24px;
+  font-weight: 700;
+}
+
+.chapters ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.chapters li {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.chapters li:hover {
+  background: rgba(198, 140, 64, 0.08);
+  border-color: rgba(198, 140, 64, 0.25);
+}
+
+.time {
+  font-variant-numeric: tabular-nums;
+  font-size: 18px;
+  color: #c68c40;
+  min-width: 56px;
+  font-weight: 700;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.era {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #9aa7b4;
+}
+
+.titles {
+  font-size: 18px;
+  color: #f4f1ea;
+}
+
+.titles .sep {
+  color: #5b6773;
+  margin: 0 10px;
+}
+
+footer {
+  margin-top: 64px;
+  text-align: center;
+  color: #6b7682;
+  font-size: 14px;
+}
